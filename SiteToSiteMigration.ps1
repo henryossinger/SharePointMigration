@@ -7,7 +7,7 @@ Write-Host "Please specify the source folder you would like to move the items fr
 Write-host "========================"
 
 $SourceFolder = Read-Host "Source Folder:"
-Write-Host "Please specify the destination folder (name of the folder the item wises to be moved to on the other site)"
+Write-Host "Please specify the destination folder (name of the folder the item wishes to be moved to on the other site)"
 $DestinationFolder = Read-Host "Destination Folder:" 
 
 Write-Host "================================================" -Foregroundcolor Green
